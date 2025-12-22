@@ -32,7 +32,7 @@ contract MeroMero is
         __ERC20Pausable_init();
         __ERC20Permit_init("MeroMero");
 
-        _mint(initialOwner, 1000000 * 10 ** decimals());
+        _mint(initialOwner, 1_000_000 ether);
     }
 
     function mint(address to, uint256 amount) public onlyOwner {

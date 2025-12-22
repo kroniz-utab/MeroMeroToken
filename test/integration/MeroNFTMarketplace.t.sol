@@ -147,10 +147,7 @@ contract MeroNFTMarketplaceTest is Test {
             token.balanceOf(creator),
             creatorInitialBalance + (initialPrice - (initialPrice * marketplaceFeeBps) / totalBps) + expectedRoyalty
         );
-        assertEq(
-            token.balanceOf(otherUser),
-            otherUserInitialBalance - secondHandPrice
-        );
+        assertEq(token.balanceOf(otherUser), otherUserInitialBalance - secondHandPrice);
 
         vm.stopPrank();
     }
